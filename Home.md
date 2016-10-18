@@ -15,6 +15,24 @@ The following changes and addition to the original ncclient (which can be found 
 - additions: **ncclient/ncclient/manager.py**
     - added the new RPCs to the operations of the manager to make them useable
 
+## Whats new?
+
+- New RPCs:
+    - establish subscription
+    - modify subscription
+    - delete subscription
+    - get subscription
+
+- receiving control plane Notifications:
+    - notificationComplete
+    - subscription-started
+    - subscription-modified
+    - subscription-terminated
+    - subscription-suspended
+    - subscription-resumed
+    - push-update
+    - push-change-update
+
 ## Getting started
 Follow these steps to run the YangPushDemo.py:
 
