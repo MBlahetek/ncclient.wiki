@@ -7,7 +7,7 @@ The following changes and addition to the original ncclient (which can be found 
 - created: **ncclient/ncclient/operations/subscribe_yangpush.py**
     - enables the core functionality specified in RFC 5277bis
 - created: **ncclient/ncclient/operations/subscribe.py**
-    - created by Alvin Heng in a [previous project](https://github.com/alvinooo/ncclient). His project served as basis for this further implementation.
+    - created by [Alvin Heng](https://github.com/alvinooo) in a [previous project](https://github.com/alvinooo/ncclient). His project served as basis for this further implementation.
 - created: **ncclient/examples/YangPushDemo.py**
     - demo file with a simple GUI which shows how the new functionality can be used.
 - created: **ncclient/ncclient/devices/opendaylight.py**
