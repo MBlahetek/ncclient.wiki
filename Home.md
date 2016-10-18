@@ -1,6 +1,3 @@
-![](https://upload.wikimedia.org/wikipedia/de/0/07/Signet_unibw.svg)
-
-
 # About the project
 This version of the ncclient was augmented to send RPC and retrieve notifications specified in [RFC5277bis](https://tools.ietf.org/html/draft-ietf-netconf-rfc5277bis-00). This version also serves as an test client for the server implementation of [YANG-Push](https://tools.ietf.org/html/draft-ietf-netconf-yang-push-03) and [RFC5277bis](https://tools.ietf.org/html/draft-ietf-netconf-rfc5277bis-00) in OpenDaylight. Further information about the corresponding OpenDaylight project can be found [here](https://github.com/DarioSchwarzbach/netconf).
 
