@@ -17,7 +17,7 @@ Therefore the following changes and addition to the original ncclient (which can
 
 Follow these steps to run the YangPushDemo.py:
 
-1. Follow the general installation guide in the README[README](https://github.com/MBlahetek/ncclient/blob/master/README.md)
+1. Follow the general installation guide in the [README](https://github.com/MBlahetek/ncclient/blob/master/README.md)
 2. git clone https://github.com/MBlahetek/ncclient.git
 3. cd ncclient/
 4. python setup.py build
