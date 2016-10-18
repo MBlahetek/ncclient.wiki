@@ -13,7 +13,7 @@ The following changes and addition to the original ncclient (which can be found 
 - created: ncclient/ncclient/devices/opendaylight.py
     - this was needed, because the capabilities of the default device file caused problemes. The capability "urn:ietf:params:netconf:base:1.1" had to be removed to make communication with OpenDaylight work.
 - additions: ncclient/ncclient/manager.py
-    - added the new RPC to the operations of the manager to make them useable
+    - added the new RPCs to the operations of the manager to make them useable
 
 ## Getting started
 Follow these steps to run the YangPushDemo.py:
