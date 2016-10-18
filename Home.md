@@ -42,3 +42,6 @@ The following changes and addition to the original ncclient (which can be found 
 - receiving YANG-Push notifications:
     - push-update
     - push-change-update
+
+## Known Issues
+The NCClient gets stuck for a few seconds, when the RPCReplyListener receives a notification in the short time slot he waits for the RPC-Reply. In that case the only conesequence is that the RPC-Reply won't be processed correctly.
