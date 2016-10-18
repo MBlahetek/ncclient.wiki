@@ -1,6 +1,16 @@
 # About the project
 This version of the ncclient was augmented to send RPC and retrieve notifications specified in [RFC5277bis](https://tools.ietf.org/html/draft-ietf-netconf-rfc5277bis-00). This version also serves as an test client for the server implementation of [YANG-Push](https://tools.ietf.org/html/draft-ietf-netconf-yang-push-03) and [RFC5277bis](https://tools.ietf.org/html/draft-ietf-netconf-rfc5277bis-00) in OpenDaylight. Further information about the corresponding OpenDaylight project can be found [here](https://github.com/DarioSchwarzbach/netconf).
 
+## Getting started
+Follow these steps to run the YangPushDemo.py:
+
+1. Follow the general installation guide in the [README](https://github.com/MBlahetek/ncclient/blob/master/README.md)
+2. `git clone https://github.com/MBlahetek/ncclient.git`
+3. `cd ncclient/`
+4. `python setup.py build`
+5. `sudo python setup.py intall`
+6. `python examples/YangPushDemo.py`
+
 ## Changes
 The following changes and addition to the original ncclient (which can be found here: https://github.com/ncclient/ncclient) have been made:
 
@@ -32,16 +42,3 @@ The following changes and addition to the original ncclient (which can be found 
 - receiving YANG-Push notifications:
     - push-update
     - push-change-update
-
-## Getting started
-Follow these steps to run the YangPushDemo.py:
-
-1. Follow the general installation guide in the [README](https://github.com/MBlahetek/ncclient/blob/master/README.md)
-2. `git clone https://github.com/MBlahetek/ncclient.git`
-3. `cd ncclient/`
-4. `python setup.py build`
-5. `sudo python setup.py intall`
-6. `python examples/YangPushDemo.py`
-
-
-
