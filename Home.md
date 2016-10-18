@@ -1,7 +1,8 @@
-Welcome to the ncclient wiki!
-
+# About the project
 This version of the ncclient was augmented to send RPC and retrieve notifications specified in [RFC5277bis](https://tools.ietf.org/html/draft-ietf-netconf-rfc5277bis-00). This version also served as an test client for the server implementation of [YANG-Push](https://tools.ietf.org/html/draft-ietf-netconf-yang-push-03) and [RFC5277bis](https://tools.ietf.org/html/draft-ietf-netconf-rfc5277bis-00) in OpenDaylight.
-Therefore the following changes and addition to the original ncclient (which can be found here: https://github.com/ncclient/ncclient) have been made:
+
+## Changes
+The following changes and addition to the original ncclient (which can be found here: https://github.com/ncclient/ncclient) have been made:
 
 - created: ncclient/ncclient/operations/subscribe_yangpush.py 
     - enables the core functionality specified in RFC 5277bis
@@ -14,7 +15,7 @@ Therefore the following changes and addition to the original ncclient (which can
 - additions: ncclient/ncclient/manager.py
     - added the new RPC to the operations of the manager to make them useable
 
-
+## Getting started
 Follow these steps to run the YangPushDemo.py:
 
 1. Follow the general installation guide in the [README](https://github.com/MBlahetek/ncclient/blob/master/README.md)
