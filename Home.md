@@ -22,14 +22,14 @@ The following changes and addition to the original ncclient (which can be found 
     - modify subscription
     - delete subscription
     - get subscription
-
-- receiving control plane Notifications:
+- receiving control plane notifications:
     - notificationComplete
     - subscription-started
     - subscription-modified
     - subscription-terminated
     - subscription-suspended
     - subscription-resumed
+- receiving YANG-Push notifications:
     - push-update
     - push-change-update
 
