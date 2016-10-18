@@ -4,7 +4,7 @@ This version of the ncclient was augmented to send RPC and retrieve notification
 ## Changes
 The following changes and addition to the original ncclient (which can be found here: https://github.com/ncclient/ncclient) have been made:
 
-- created: **ncclient/ncclient/operations/subscribe_yangpush.py **
+- created: **ncclient/ncclient/operations/subscribe_yangpush.py**
     - enables the core functionality specified in RFC 5277bis
 - created: **ncclient/ncclient/operations/subscribe.py**
     - created by Alvin Heng in a [previous project](https://github.com/alvinooo/ncclient). His project served as basis for this further implementation.
